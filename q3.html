@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 | Which Dev Are You?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-q="q3">
+    <div class="quiz-card">
+        <div class="progress-container">
+            <div class="progress-fill" style="width: 60%;"></div>
+        </div>
+        <div class="indicators">
+            <div class="dot active"></div>
+            <div class="dot active"></div>
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+        <div class="step-info">
+            <span>Question 3 of 5</span>
+            <span>60%</span>
+        </div>
+        <h2 class="question-text">Someone says "it works on my machine". You think:</h2>
+        <div class="options-list">
+            <button class="option-btn" data-type="backend" data-next="q4.html">Then ship your machine</button>
+            <button class="option-btn" data-type="frontend" data-next="q4.html">Sounds like a browser caching issue honestly</button>
+            <button class="option-btn" data-type="fullstack" data-next="q4.html">Let's containerize the whole thing and call it a day</button>
+            <button class="option-btn" data-type="aiml" data-next="q4.html">Can we add some logging to understand the behavior?</button>
+            <button class="option-btn" data-type="devops" data-next="q4.html">Docker. The answer is always Docker.</button>
+        </div>
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>

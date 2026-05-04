@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q5 | Which Dev Are You?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-q="q5">
+    <div class="quiz-card">
+        <div class="progress-container">
+            <div class="progress-fill" style="width: 100%;"></div>
+        </div>
+        <div class="indicators">
+            <div class="dot active"></div>
+            <div class="dot active"></div>
+            <div class="dot active"></div>
+            <div class="dot active"></div>
+            <div class="dot active"></div>
+        </div>
+        <div class="step-info">
+            <span>Question 5 of 5</span>
+            <span>100%</span>
+        </div>
+        <h2 class="question-text">Your code review comment style is best described as:</h2>
+        <div class="options-list">
+            <button class="option-btn" data-type="frontend" data-next="result.html">Nit: please add a space after the comma</button>
+            <button class="option-btn" data-type="backend" data-next="result.html">Why are we not indexing this column?</button>
+            <button class="option-btn" data-type="fullstack" data-next="result.html">LGTM — ship it</button>
+            <button class="option-btn" data-type="devops" data-next="result.html">Have you considered what happens at 10x scale?</button>
+            <button class="option-btn" data-type="aiml" data-next="result.html">This could be a one-liner with the right model</button>
+        </div>
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>

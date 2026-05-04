@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1 | Which Dev Are You?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-q="q1">
+    <div class="quiz-card">
+        <div class="progress-container">
+            <div class="progress-fill" style="width: 20%;"></div>
+        </div>
+        <div class="indicators">
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+        <div class="step-info">
+            <span>Question 1 of 5</span>
+            <span>20%</span>
+        </div>
+        <h2 class="question-text">It's Friday 4pm. A critical bug just dropped in production. You:</h2>
+        <div class="options-list">
+            <button class="option-btn" data-type="backend" data-next="q2.html">Open a terminal and start grepping logs immediately</button>
+            <button class="option-btn" data-type="frontend" data-next="q2.html">Check the browser console — probably a JS error</button>
+            <button class="option-btn" data-type="fullstack" data-next="q2.html">Create a hotfix branch and write a test first</button>
+            <button class="option-btn" data-type="aiml" data-next="q2.html">Spin up an AI agent to triage it while I make coffee</button>
+            <button class="option-btn" data-type="devops" data-next="q2.html">Check the monitoring dashboard and alert the team</button>
+        </div>
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>

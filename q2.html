@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 | Which Dev Are You?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-q="q2">
+    <div class="quiz-card">
+        <div class="progress-container">
+            <div class="progress-fill" style="width: 40%;"></div>
+        </div>
+        <div class="indicators">
+            <div class="dot active"></div>
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+        <div class="step-info">
+            <span>Question 2 of 5</span>
+            <span>40%</span>
+        </div>
+        <h2 class="question-text">Your dream side project is:</h2>
+        <div class="options-list">
+            <button class="option-btn" data-type="backend" data-next="q3.html">A blazing-fast REST API with zero dependencies</button>
+            <button class="option-btn" data-type="frontend" data-next="q3.html">An interactive micro-site with wild CSS animations</button>
+            <button class="option-btn" data-type="fullstack" data-next="q3.html">A SaaS app that actually makes $500/month</button>
+            <button class="option-btn" data-type="aiml" data-next="q3.html">A model that predicts something weird and fun</button>
+            <button class="option-btn" data-type="devops" data-next="q3.html">A homelab Kubernetes cluster for absolutely no reason</button>
+        </div>
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>
